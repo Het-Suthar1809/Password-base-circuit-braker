@@ -1,0 +1,39 @@
+1. 4x4 Keypad to Arduino Uno
+A standard 4x4 keypad has 8 pins (4 for rows, 4 for columns). Based on your instruction to connect from pin 9 down to 2, the wiring is sequential:
+
+Keypad Pin 1 (Row 1) ➔ Arduino Digital Pin 9
+
+Keypad Pin 2 (Row 2) ➔ Arduino Digital Pin 8
+
+Keypad Pin 3 (Row 3) ➔ Arduino Digital Pin 7
+
+Keypad Pin 4 (Row 4) ➔ Arduino Digital Pin 6
+
+Keypad Pin 5 (Col 1) ➔ Arduino Digital Pin 5
+
+Keypad Pin 6 (Col 2) ➔ Arduino Digital Pin 4
+
+Keypad Pin 7 (Col 3) ➔ Arduino Digital Pin 3
+
+Keypad Pin 8 (Col 4) ➔ Arduino Digital Pin 2
+
+2. 5V Relay Module to Arduino Uno
+The relay acts as a switch controlled by the Arduino to turn the high-voltage bulb on and off.
+
+Relay Signal (IN) ➔ Arduino Digital Pin 13
+
+Relay VCC (+) ➔ Arduino VIN pin (Note: Since you are powering the board via USB, the 5V pin is also highly recommended for 5V modules, but VIN will work based on your specific setup)
+
+Relay GND (-) ➔ Arduino GND pin
+
+3. Bulb to Relay Module
+To control the bulb, the relay intercepts the live AC wire to act as an automated switch. Warning: Please be extremely careful when handling AC mains power.
+
+AC Mains Live Wire ➔ Relay COM (Common) terminal
+
+Relay NO (Normally Open) terminal ➔ Bulb Holder Live terminal
+
+AC Mains Neutral Wire ➔ Bulb Holder Neutral terminal
+
+4. Power Supply
+5V Power Bank ➔ Connected directly to the Arduino Uno via the USB cable (as shown in the image).
